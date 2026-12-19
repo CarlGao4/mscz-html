@@ -120,7 +120,7 @@ const hex_to_uint8 = (hex) => {
     return arr;
 }
 
-let SpessaSynth_url_prefix = "https://cdn.jsdelivr.net/npm/spessasynth_lib@4.0.11/"
+let SpessaSynth_url_prefix = "https://cdn.jsdelivr.net/npm/spessasynth_lib@4.3.14/"
 
 let load_idx = 0;
 let global_vars = new Object();
